@@ -42,7 +42,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Copilot CLI
-        run: npm install -g @github/copilot
+        run: npm install -g @github/copilot@1.0.129
 
       - name: Check submission or update request
         run: python3 -m awesome_bot process-issue --issue "$ISSUE"
